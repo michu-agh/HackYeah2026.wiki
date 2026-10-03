@@ -1,30 +1,25 @@
-# HackYeah 2026 — Documentation & Wiki
+# CrisisMesh — Tactical Mesh Radio System
 
-Witamy w oficjalnej dokumentacji projektu stworzonego podczas **HackYeah 2026** w repozytorium [`michu-agh/HackYeah2026`](https://github.com/michu-agh/HackYeah2026).
-
----
-
-## Spis Treści
-1. [O Projekcie](#-o-projekcie)
-2. [Architektura Systemu](#-architektura-systemu)
-3. [Użyte Technologie](#-użyte-technologie)
-4. [Instrukcja Uruchomienia (Szybki Start)](#-instrukcja-uruchomienia-szybki-start)
-5. [Struktura Repozytorium](#-struktura-repozytorium)
-6. [Praca z Kodem (Contributing)](#-praca-z-kodem-contributing)
+Welcome to the official documentation for **CrisisMesh**, a low-power, resilient emergency communication system designed to relay tactical messages over decentralized mesh networks (ESP32 / LoRa / 2.4GHz) when traditional infrastructure fails.
 
 ---
 
-## O Projekcie
+## System Overview
 
-* **Repozytorium:** [michu-agh/HackYeah2026](https://github.com/michu-agh/HackYeah2026)
-* **Wydarzenie:** HackYeah 2026
-* **Zespół:** AGHUJ
+CrisisMesh acts as an emergency gateway bridging a web-based tactical control dashboard with local mesh nodes over Serial/UART connections.
 
-### Opis Rozwiązania
-Projekt rozwiązuje problem przetwarzania i analizy danych w czasie rzeczywistym, udostępniając intuicyjny interfejs użytkownika oraz wydajne API w części backendowej.
+### Key Features
+* **Zero-Infrastructure Messaging:** Relays packets over encrypted radio mesh channels.
+* **Tactical Control Panel:** High-contrast, dark-mode Glassmorphism web UI built for operational visibility.
+* **Hardware Telemetry:** Real-time monitoring of Serial port state, packet TX counts, and ACK receipts via WebSockets.
+* **Strict Frame Limits:** Designed for low-bandwidth environments with automated character limit counters (64 bytes/payload).
+* **Hardware Security:** Built-in hardware abstraction for AES-128-GCM encrypted broadcasts.
 
 ---
 
-## Architektura Systemu
+## Quick Links
 
-System składa się z trzech głównych warstw łączących się za pośrednictwem interfejsu REST / WebSocket:
+* [[Architecture & Data Flow]] — Technical breakdown of the gateway and packet structure.
+* [[Hardware Setup & ESP32]] — Flashing instructions and pinout configuration.
+* [[API & WebSocket Reference]] — REST endpoints and real-time event schemas.
+* [[Deployment Guide]] — Running CrisisMesh on Raspberry Pi and Linux gateways.
